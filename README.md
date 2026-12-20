@@ -6,9 +6,11 @@ It includes the official **News** and **Notices** categories and excludes **Even
 
 ## Purpose and authorship
 
-This is a small open-source utility whose sole purpose is to make Silver Palace's official English News and Notices available through a public RSS feed.
+This project exists for one purpose only: to provide a public RSS feed of Silver Palace's official English News and Notices as an open-source resource.
 
-The README, feed-generation code, and automation workflow were created with ChatGPT (OpenAI) at the repository owner's direction. The project is published openly so anyone can inspect, use, or adapt it. It is not intended for commercial use or any purpose beyond providing this community utility.
+**This project was created entirely by ChatGPT (OpenAI).** The README, feed-generation code, and automation workflow were written by ChatGPT. The repository owner requested the project and publishes it publicly, but the project itself was made by ChatGPT—not by a community of contributors.
+
+The source is public so anyone can inspect, use, and adapt it.
 
 ## Feed URL
 
@@ -38,4 +40,4 @@ In Steam, open the External Data Sources plugin settings, add the feed URL above
 
 ## Disclaimer
 
-This is an unofficial, community-made project and is not affiliated with, endorsed by, or sponsored by Elementa Games or the Silver Palace developers. All game names, article content, and artwork remain the property of their respective owners.
+This is an unofficial project created by ChatGPT (OpenAI). It is not affiliated with, endorsed by, or sponsored by Elementa Games or the Silver Palace developers. All game names, article content, and artwork remain the property of their respective owners.
