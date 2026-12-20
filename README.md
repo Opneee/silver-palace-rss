@@ -4,6 +4,12 @@ This repository builds an RSS 2.0 feed from the official Silver Palace English n
 
 It includes the official **News** and **Notices** categories and excludes **Events**.
 
+## Purpose and authorship
+
+This is a small open-source utility whose sole purpose is to make Silver Palace's official English News and Notices available through a public RSS feed.
+
+The README, feed-generation code, and automation workflow were created with ChatGPT (OpenAI) at the repository owner's direction. The project is published openly so anyone can inspect, use, or adapt it. It is not intended for commercial use or any purpose beyond providing this community utility.
+
 ## Feed URL
 
 After enabling GitHub Pages, the feed will be available at:
@@ -28,4 +34,8 @@ In Steam, open the External Data Sources plugin settings, add the feed URL above
 
 - Every article links directly to the official Silver Palace website.
 - No fan-site articles are included.
-- If the official site changes its markup and the scraper cannot identify News/Notices articles, the workflow fails rather than publishing an empty feed.
+- If the official site changes its API or response format and the feed builder can no longer identify News/Notices articles, the workflow fails rather than publishing an empty feed.
+
+## Disclaimer
+
+This is an unofficial, community-made project and is not affiliated with, endorsed by, or sponsored by Elementa Games or the Silver Palace developers. All game names, article content, and artwork remain the property of their respective owners.
