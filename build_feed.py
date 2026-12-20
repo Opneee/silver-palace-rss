@@ -17,7 +17,7 @@ OUT = "feed.xml"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; SilverPalaceRSS/1.0; +https://github.com/Opneee/silver-palace-rss)"
 }
-DETAIL_RE = re.compile(r"/en-us/(?:news|newsDetail)/?\?id=(\d+)", re.I)
+DETAIL_RE = re.compile(r"(?:^|/)(?:news|newsDetail)/?\?id=(\d+)", re.I)
 DATE_RE = re.compile(r"\b(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})")
 
 
@@ -94,7 +94,8 @@ def main() -> None:
                 img.get("src") or img.get("data-src") or img.get("data-original") or "",
             )
 
-        link = urljoin(BASE, href)
+        normalized_href = href if href.startswith("/") else "/en-us/" + href.lstrip("/")
+        link = urljoin(BASE, normalized_href)
         posts[match.group(1)] = {
             "title": title,
             "link": link,
