@@ -17,7 +17,7 @@ OUT = "feed.xml"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; SilverPalaceRSS/1.0; +https://github.com/Opneee/silver-palace-rss)"
 }
-DETAIL_RE = re.compile(r"/en-us/newsDetail/?\?id=(\d+)", re.I)
+DETAIL_RE = re.compile(r"/en-us/(?:news|newsDetail)/?\?id=(\d+)", re.I)
 DATE_RE = re.compile(r"\b(20\d{2})[./年-](\d{1,2})[./月-](\d{1,2})")
 
 
